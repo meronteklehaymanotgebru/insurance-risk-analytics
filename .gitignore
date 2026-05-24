@@ -12,9 +12,6 @@ venv/
 # Jupyter
 .ipynb_checkpoints/
 
-# DVC
-.dvc/
-*.dvc
 
 # Data files tracked by DVC
 data/*.csv

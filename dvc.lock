@@ -1,0 +1,18 @@
+schema: '2.0'
+stages:
+  clean:
+    cmd: python src/clean_data.py
+    deps:
+    - path: data/insurance_data.csv
+      hash: md5
+      md5: 1846c9c80019e93300c46191738efbe9
+      size: 1342065
+    - path: src/clean_data.py
+      hash: md5
+      md5: 7a913ba2f77b5779b9bf75d44470df37
+      size: 1277
+    outs:
+    - path: data/insurance_data_cleaned.csv
+      hash: md5
+      md5: 53c07c53e1ccdf0d3c17763cc1bd00fb
+      size: 1655663

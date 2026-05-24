@@ -1,0 +1,4 @@
+[core]
+    remote = localstorage
+['remote "localstorage"']
+    url = /home/meron-t-gebru/dvc_storage/insurance_data
