@@ -23,3 +23,17 @@ AlphaCare Insurance Solutions (ACIS) is preparing for an aggressive growth phase
 git clone <repo-url>
 cd insurance-risk-analytics
 pip install -r requirements.txt
+```
+
+## Data Versioning with DVC
+
+The dataset is tracked with DVC. To pull the data and reproduce the cleaned version:
+
+# Install DVC if you haven't
+pip install dvc
+
+# Pull the raw data and cleaned data from the remote
+dvc pull
+
+# (Optional) Reproduce the pipeline
+dvc repro
